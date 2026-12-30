@@ -5,6 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Oluwole Gaius | Full-stack and machine learning developer</title>
 <meta name="description" content="Portfolio of Oluwole Gaius: web apps and machine learning tools, built by a developer with a statistics and computer science background.">
+<link rel="canonical" href="https://gaiuso33.github.io/Gaius-portfolio/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://gaiuso33.github.io/Gaius-portfolio/">
+<meta property="og:title" content="Oluwole Gaius | Software engineer and frontend developer">
+<meta property="og:description" content="Portfolio of Oluwole Gaius: web apps and machine learning tools, built by a developer with a statistics and computer science background.">
+<meta property="og:image" content="https://gaiuso33.github.io/Gaius-portfolio/images/share-preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Oluwole Gaius, software engineer and frontend developer">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
 <style>
@@ -43,7 +53,7 @@ h2{font-size:1.9rem;letter-spacing:-.02em;margin:0 0 1.75rem}
 .filters{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1.5rem}
 .filters button{font:inherit;font-size:.92rem;padding:.4rem 1rem;border-radius:2rem;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
 .filters button[aria-pressed=true]{background:var(--acc);color:var(--accInk);border-color:var(--acc)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.25rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:1.25rem}
 .card{background:var(--card);border:1px solid var(--line);border-radius:.75rem;padding:1.5rem;display:flex;flex-direction:column}
 .card small{color:var(--acc);font-weight:600}
 .card h3{font-size:1.25rem;margin:.25rem 0 .6rem}
@@ -57,10 +67,11 @@ footer{padding:2rem 0;text-align:center;font-size:.85rem;color:var(--mute)}
 .job{display:grid;grid-template-columns:200px 1fr;gap:2rem;padding:1.5rem 0;border-top:1px solid var(--line)}.job:first-of-type{border-top:0;padding-top:0}
 .job .when{color:var(--mute);font-size:.92rem}.job h3{font-size:1.2rem;margin:0}.job .org{color:var(--acc);font-weight:600;margin:0 0 .6rem}
 .job ul{margin:0;padding-left:1.1rem;color:var(--mute)}.job li{margin-bottom:.35rem}
-.pro{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1rem;margin-bottom:2.5rem}.pro div{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--hi);border-radius:.6rem;padding:1.1rem 1.25rem}.pro details{margin-top:.6rem;font-size:.9rem}.pro summary{cursor:pointer;color:var(--acc);font-weight:600}.pro ul{margin:.5rem 0 0;padding-left:1.1rem;color:var(--mute)}.pro b{display:block}.pro span{color:var(--mute);font-size:.9rem}
+.pro{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1rem;margin-bottom:2.5rem}.pro div{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--hi);border-radius:.6rem;padding:1.1rem 1.25rem}.pro details{margin-top:.6rem;font-size:.9rem}.pro summary{cursor:pointer;color:var(--acc);font-weight:600}.pro ul{margin:.5rem 0 0;padding-left:1.1rem;color:var(--mute)}.pro b{display:block}.pro span{color:var(--mute);font-size:.9rem}
+.more summary{cursor:pointer;color:var(--acc);font-weight:600}.more .certs{margin-top:1.5rem}summary:focus-visible{outline:3px solid var(--hi);outline-offset:3px}
 .certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:2rem}.certs h3{font-size:1rem;margin:0 0 .75rem}
 .certs ul{list-style:none;margin:0;padding:0}.certs li{padding:.4rem 0;border-bottom:1px solid var(--line);font-size:.95rem}.certs li span{color:var(--mute);font-size:.85rem;display:block}
-@media(max-width:720px){.hero{flex-direction:column-reverse;align-items:flex-start;gap:2rem}.job{grid-template-columns:1fr;gap:.5rem}.about{grid-template-columns:1fr;gap:2rem}nav{gap:1rem}}
+@media(max-width:720px){.hero{flex-direction:column-reverse;align-items:flex-start;gap:2rem}.job{grid-template-columns:1fr;gap:.5rem}.about{grid-template-columns:1fr;gap:2rem}header{flex-direction:column;align-items:flex-start;gap:.35rem}nav{flex-wrap:wrap;gap:0 .75rem;font-size:.875rem}nav a{padding:.4rem 0}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
@@ -68,7 +79,7 @@ footer{padding:2rem 0;text-align:center;font-size:.85rem;color:var(--mute)}
 <div class="wrap">
   <header>
     <a href="#top" id="logo"></a>
-    <nav aria-label="Main"><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+    <nav aria-label="Main"><a href="#projects">Projects</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
   </header>
 
   <main id="top">
@@ -88,6 +99,12 @@ footer{padding:2rem 0;text-align:center;font-size:.85rem;color:var(--mute)}
      <img class="photo" id="photo" alt="Portrait of Oluwole Gaius" hidden>
     </div>
 
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="filters" id="filters" role="group" aria-label="Filter projects"></div>
+      <div class="grid" id="projectGrid"></div>
+    </section>
+
     <section id="about">
       <h2>About me</h2>
       <div class="about">
@@ -100,13 +117,7 @@ footer{padding:2rem 0;text-align:center;font-size:.85rem;color:var(--mute)}
 
     <section id="skills"><h2>What I work with</h2><div class="skills" id="skillList"></div></section>
 
-    <section id="certs"><h2>Certifications</h2><div class="pro" id="proList"></div><div class="certs" id="certList"></div></section>
-
-    <section id="projects">
-      <h2>Projects</h2>
-      <div class="filters" id="filters" role="group" aria-label="Filter projects"></div>
-      <div class="grid" id="projectGrid"></div>
-    </section>
+    <section id="certs"><h2>Certifications</h2><div class="pro" id="proList"></div><details class="more"><summary id="certSummary">Individual course certificates</summary><div class="certs" id="certList"></div></details></section>
 
     <section id="contact" class="contact">
       <h2>Have a project in mind?</h2>
@@ -136,6 +147,7 @@ if (PROFILE.cv) { $("cvBtn").href = PROFILE.cv; $("cvBtn").hidden = false; }
 $("jobs").innerHTML = EXPERIENCE.map(j => `<div class="job"><div class="when">${esc(j.when)}<br>${esc(j.note)}</div><div><h3>${esc(j.role)}</h3><p class="org">${esc(j.org)}</p><ul>${j.points.map(p => `<li>${esc(p)}</li>`).join("")}</ul></div></div>`).join("");
 $("proList").innerHTML = PRO_CERTS.map(c => `<div><b>${esc(c.name)}</b><span>${esc(c.issuer)}, ${esc(c.year)}</span>${c.courses.length ? `<details><summary>${c.courses.length} courses included</summary><ul>${c.courses.map(x => `<li>${esc(x)}</li>`).join("")}</ul></details>` : ""}</div>`).join("");
 $("certList").innerHTML = Object.entries(CERTIFICATES).map(([g, l]) => `<div><h3>${esc(g)}</h3><ul>${l.map(([n, i]) => `<li>${esc(n)}<span>${esc(i)}, 2026</span></li>`).join("")}</ul></div>`).join("");
+$("certSummary").textContent = `See all ${Object.values(CERTIFICATES).flat().length} individual course certificates`;
 $("aboutText").innerHTML = ABOUT.map(p => `<p>${esc(p)}</p>`).join("");
 $("cred").innerHTML = CREDENTIALS.map(c => `<li><b>${esc(c.what)}</b><span>${esc(c.where)} &middot; ${esc(c.when)}</span></li>`).join("");
 $("skillList").innerHTML = Object.entries(SKILLS).map(([g, list]) =>

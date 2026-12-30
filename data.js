@@ -5,7 +5,7 @@ const PROFILE = {
   intro: "I build web apps and machine learning tools that people actually use. I'm a statistics graduate finishing a computer science degree at the University of Ibadan, with hands-on experience in React, Next.js, Python and ML pipelines from internships and a team I've worked with since 2024.",
   status: "Available immediately for freelance and full-time work",
   location: "Ibadan, Oyo State, Nigeria",
-  photo: "images/IMG-20261202-WA0040.jpeg",
+  photo: "images/profile.jpg",
   email: "oluwolegaiusayokunle@gmail.com",
   github: "https://github.com/gaiuso33",
   linkedin: "",   // paste your LinkedIn profile URL; the link is hidden while empty
@@ -135,12 +135,28 @@ const CERTIFICATES = {
 // Add a project by copying one block. category decides which filter button it appears under.
 const PROJECTS = [
   {
-    title: "Automated Google Forms Generator",
+    title: "Fraud Detection Service",
     category: "ML and AI",
-    summary: "Turns written exams, quizzes and study guides into auto-graded Google Forms, saving hours of manual data entry.",
-    tags: ["Python", "Scikit-Learn", "Pandas", "NLP"],
-    github: "https://github.com/gaiuso33/form-generator-ui",
-    demo: "https://form-generator-ui.vercel.app"
+    summary: "An API that scores payments for fraud. Checking at most 1% of payments, it protects as much money as a simple rule with 31% fewer alerts. Trained on simulated payments, with tests, CI and a monitoring dashboard.",
+    tags: ["Python", "XGBoost", "FastAPI", "Docker", "Grafana"],
+    github: "https://github.com/gaiuso33/fraud-detection",
+    demo: ""
+  },
+  {
+    title: "Student Analytics",
+    category: "Web",
+    summary: "A web dashboard for schools and departments to track student performance: grades, GPA trends, course difficulty and students at risk. Staff sign in with their own accounts; administrators can enter, import and edit data, while viewers get read-only access.",
+    tags: ["React", "Python (Flask)", "Recharts"],
+    github: "https://github.com/gaiuso33/student-analytics",
+    demo: "https://student-analytics-dash.netlify.app/"
+  },
+  {
+    title: "Life Dashboard",
+    category: "ML and Web",
+    summary: "A personal dashboard that turns daily check-ins into visible progress across fitness, money and career, rewards consistency, and uses an AI advisor and forecasts to keep you on track.",
+    tags: ["Supabase", "CI/CD", "TypeScript"],
+    github: "https://github.com/gaiuso33/life-dashboard",
+    demo: "https://life-dashboard-neon-ten.vercel.app/"
   },
   {
     title: "AI-Powered Resume Screener",
@@ -151,10 +167,18 @@ const PROJECTS = [
     demo: "https://resume-checker-main-2.onrender.com"
   },
   {
+    title: "Automated Google Forms Generator",
+    category: "ML and AI",
+    summary: "Turns written exams, quizzes and study guides into auto-graded Google Forms, saving hours of manual data entry.",
+    tags: ["Python", "Scikit-Learn", "Pandas", "NLP"],
+    github: "",   // the repo is private; paste https://github.com/gaiuso33/form-generator-ui once it is public,
+    demo: "https://form-generator-ui.vercel.app"
+  },
+  {
     title: "GPA Calculator",
     category: "Web",
     summary: "A clean GPA calculator that lets students track their academic performance as they go.",
-    tags: ["React", "CSS", "JavaScript"],
+    tags: ["JavaScript", "HTML", "CSS"],
     github: "https://github.com/gaiuso33/gpa-calculator-web/",
     demo: "https://gaiuso33.github.io/gpa-calculator-web/"
   },
@@ -164,22 +188,7 @@ const PROJECTS = [
     summary: "A learning platform where students browse courses, watch lessons and track their progress.",
     tags: ["React", "CSS", "JavaScript"],
     github: "https://github.com/gaiuso33/e-learning-app",
-    demo: "https://e-learning-app.vercel.app"
-  },{
-    title: "Life Dashboard",
-    category: "ML and Web",
-    summary: "A personal dashboard that turns daily check-ins into visible progress across fitness, money and career, rewards consistency, and uses an AI advisor and forecasts to keep you on track.",
-    tags: ["Supabase", "CI/CD", "TypeScript"],
-    github: "https://github.com/gaiuso33/life-dashboard",
-    demo: "https://life-dashboard-neon-ten.vercel.app/"
-  },
-  {
-    title: "Student Analytics",
-    category: "Web",
-    summary: "A web dashboard for schools and departments to track student performance: grades, GPA trends, course difficulty and students at risk. Staff sign in with their own accounts; administrators can enter, import and edit data, while viewers get read-only access.",
-    tags: ["Python", "Javascript"],
-    github: "https://github.com/gaiuso33/student-analytics",
-    demo: "https://student-analytics-dash.netlify.app/"
+    demo: ""   // the old Vercel link is down; paste the new one after redeploying
   }
   /* ,{ title: "", category: "Web", summary: "", tags: [], github: "", demo: "" } */
 ];
