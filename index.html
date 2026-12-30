@@ -3,17 +3,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Oluwole Gaius | Full-stack and machine learning developer</title>
+<title>Oluwole Gaius | Full-stack developer who builds machine learning tools</title>
+<link rel="icon" type="image/png" sizes="96x96" href="images/favicon.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <meta name="description" content="Portfolio of Oluwole Gaius: web apps and machine learning tools, built by a developer with a statistics and computer science background.">
 <link rel="canonical" href="https://gaiuso33.github.io/Gaius-portfolio/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://gaiuso33.github.io/Gaius-portfolio/">
-<meta property="og:title" content="Oluwole Gaius | Software engineer and frontend developer">
+<meta property="og:title" content="Oluwole Gaius | Full-stack developer who builds machine learning tools">
 <meta property="og:description" content="Portfolio of Oluwole Gaius: web apps and machine learning tools, built by a developer with a statistics and computer science background.">
 <meta property="og:image" content="https://gaiuso33.github.io/Gaius-portfolio/images/share-preview.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Oluwole Gaius, software engineer and frontend developer">
+<meta property="og:image:alt" content="Oluwole Gaius, full-stack developer who builds machine learning tools">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
@@ -33,7 +35,7 @@ nav{display:flex;gap:1.5rem;font-size:.95rem}nav a{color:var(--mute)}nav a:hover
 .status:before{content:"";width:.6rem;height:.6rem;border-radius:50%;background:var(--hi);animation:pulse 2s ease-out 3}
 @keyframes pulse{50%{box-shadow:0 0 0 8px transparent;transform:scale(1.2)}}
 h1{font-size:clamp(2.8rem,8vw,5.5rem);line-height:1;letter-spacing:-.03em;font-weight:800;margin:0 0 1.25rem}
-.title{font-size:clamp(1.2rem,3vw,1.7rem);font-weight:600;color:var(--acc);margin:0 0 1.25rem}
+.title{text-wrap:balance;font-size:clamp(1.2rem,3vw,1.7rem);font-weight:600;color:var(--acc);margin:0 0 1.25rem}
 .intro{max-width:36em;color:var(--mute);margin:0 0 2rem}
 .btns{display:flex;flex-wrap:wrap;gap:.75rem}
 .btn{display:inline-block;padding:.8rem 1.4rem;border-radius:.5rem;font-weight:600;text-decoration:none;border:2px solid var(--acc)}
@@ -55,6 +57,7 @@ h2{font-size:1.9rem;letter-spacing:-.02em;margin:0 0 1.75rem}
 .filters button[aria-pressed=true]{background:var(--acc);color:var(--accInk);border-color:var(--acc)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:1.25rem}
 .card{background:var(--card);border:1px solid var(--line);border-radius:.75rem;padding:1.5rem;display:flex;flex-direction:column}
+.shot{display:block;height:auto;width:calc(100% + 3rem);margin:-1.5rem -1.5rem 1.25rem;aspect-ratio:16/9;object-fit:cover;object-position:top;border-bottom:1px solid var(--line);border-radius:.7rem .7rem 0 0}
 .card small{color:var(--acc);font-weight:600}
 .card h3{font-size:1.25rem;margin:.25rem 0 .6rem}
 .card p{margin:0 0 1rem;color:var(--mute);font-size:.98rem;flex:1}
@@ -78,25 +81,25 @@ footer{padding:2rem 0;text-align:center;font-size:.85rem;color:var(--mute)}
 <body>
 <div class="wrap">
   <header>
-    <a href="#top" id="logo"></a>
+    <a href="#top" id="logo">Oluwole Gaius</a>
     <nav aria-label="Main"><a href="#projects">Projects</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
   </header>
 
   <main id="top">
     <div class="hero">
      <div>
-      <p class="status" id="status"></p>
-      <h1 id="name"></h1>
-      <p class="title" id="title"></p>
-      <p class="where" id="where"></p>
-      <p class="intro" id="intro"></p>
+      <p class="status" id="status">Available immediately for freelance and full-time work</p>
+      <h1 id="name">Oluwole Gaius</h1>
+      <p class="title" id="title">Full-stack developer who builds machine learning tools</p>
+      <p class="where" id="where">Ibadan, Oyo State, Nigeria</p>
+      <p class="intro" id="intro">I build web apps and machine learning tools that people actually use. I'm a statistics graduate finishing a computer science degree at the University of Ibadan, with hands-on experience in React, Next.js, Python and ML pipelines from internships and a team I've worked with since 2024.</p>
       <div class="btns">
         <a class="btn main" href="#projects">See my projects</a>
         <a class="btn alt" id="hireBtn" href="#contact">Work with me</a>
-        <a class="btn alt" id="cvBtn" href="#" hidden download>Download CV</a>
+        <a class="btn alt" id="cvBtn" href="OluwoleGaius.pdf" download>Download CV</a>
       </div>
      </div>
-     <img class="photo" id="photo" alt="Portrait of Oluwole Gaius" hidden>
+     <img class="photo" id="photo" src="images/profile.jpg" width="220" height="220" alt="Portrait of Oluwole Gaius">
     </div>
 
     <section id="projects">
@@ -122,7 +125,7 @@ footer{padding:2rem 0;text-align:center;font-size:.85rem;color:var(--mute)}
     <section id="contact" class="contact">
       <h2>Have a project in mind?</h2>
       <p>Tell me what you're trying to build or fix. I reply to every message, usually within a day.</p>
-      <a class="btn main" id="mailBtn" href="#">Email me</a>
+      <a class="btn main" id="mailBtn" href="mailto:oluwolegaiusayokunle@gmail.com">Email me</a>
       <div class="social" id="social"></div>
       <p class="hobby">Away from the keyboard I keep a catalog of every animal I've met. <a href="animals_ive_met.html">Take a look</a>.</p>
     </section>
@@ -165,6 +168,7 @@ function drawProjects() {
   $("filters").innerHTML = cats.map(c => `<button aria-pressed="${c === active}" data-c="${esc(c)}">${esc(c)}</button>`).join("");
   $("projectGrid").innerHTML = PROJECTS.filter(p => active === "All" || p.category === active).map(p => `
     <article class="card">
+      ${p.image ? `<img class="shot" src="${esc(p.image)}" alt="${esc(p.alt)}" width="960" height="540" loading="lazy">` : ""}
       <small>${esc(p.category)}</small>
       <h3>${esc(p.title)}</h3>
       <p>${esc(p.summary)}</p>

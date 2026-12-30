@@ -1,7 +1,8 @@
 
+// name, title, intro, status and location are also written in index.html, so they show before this file loads. Change both.
 const PROFILE = {
   name: "Oluwole Gaius",
-  title: "Software engineer and frontend developer with machine learning experience",
+  title: "Full-stack developer who builds machine learning tools",
   intro: "I build web apps and machine learning tools that people actually use. I'm a statistics graduate finishing a computer science degree at the University of Ibadan, with hands-on experience in React, Next.js, Python and ML pipelines from internships and a team I've worked with since 2024.",
   status: "Available immediately for freelance and full-time work",
   location: "Ibadan, Oyo State, Nigeria",
@@ -132,10 +133,13 @@ const CERTIFICATES = {
   ]
 };
  
-// Add a project by copying one block. category decides which filter button it appears under.
+// Add a project by copying one block. image is optional (960 x 540 works best); alt describes it for screen readers.
+// category decides which filter button it appears under.
 const PROJECTS = [
   {
     title: "Fraud Detection Service",
+    image: "images/projects/fraud-detection.webp",
+    alt: "Monitoring dashboard with payments scored, share sent for review and response times",
     category: "ML and AI",
     summary: "An API that scores payments for fraud. Checking at most 1% of payments, it protects as much money as a simple rule with 31% fewer alerts. Trained on simulated payments, with tests, CI and a monitoring dashboard.",
     tags: ["Python", "XGBoost", "FastAPI", "Docker", "Grafana"],
@@ -144,6 +148,8 @@ const PROJECTS = [
   },
   {
     title: "Student Analytics",
+    image: "images/projects/student-analytics.webp",
+    alt: "Overview page with average GPA, pass rate and insights about sample students",
     category: "Web",
     summary: "A web dashboard for schools and departments to track student performance: grades, GPA trends, course difficulty and students at risk. Staff sign in with their own accounts; administrators can enter, import and edit data, while viewers get read-only access.",
     tags: ["React", "Python (Flask)", "Recharts"],
@@ -152,6 +158,8 @@ const PROJECTS = [
   },
   {
     title: "Life Dashboard",
+    image: "images/projects/life-dashboard.webp",
+    alt: "Money page with a savings goal and a form to log spending",
     category: "ML and Web",
     summary: "A personal dashboard that turns daily check-ins into visible progress across fitness, money and career, rewards consistency, and uses an AI advisor and forecasts to keep you on track.",
     tags: ["Supabase", "CI/CD", "TypeScript"],
@@ -160,6 +168,8 @@ const PROJECTS = [
   },
   {
     title: "AI-Powered Resume Screener",
+    image: "images/projects/resume-screener.webp",
+    alt: "Upload form for a resume and a job description",
     category: "ML and AI",
     summary: "Upload a resume PDF and a job description. It gives a match score, lists the missing skills and suggests what to improve.",
     tags: ["Python (Flask)", "PyPDF2", "Chart.js", "ReportLab"],
@@ -168,6 +178,8 @@ const PROJECTS = [
   },
   {
     title: "Automated Google Forms Generator",
+    image: "images/projects/forms-generator.webp",
+    alt: "Upload form that converts a document to a Google Form",
     category: "ML and AI",
     summary: "Turns written exams, quizzes and study guides into auto-graded Google Forms, saving hours of manual data entry.",
     tags: ["React", "Python", "FastAPI", "Gemini API"],
@@ -176,6 +188,8 @@ const PROJECTS = [
   },
   {
     title: "GPA Calculator",
+    image: "images/projects/gpa-calculator.webp",
+    alt: "Calculator with sample courses, a 4.60 GPA and a First Class result",
     category: "Web",
     summary: "A clean GPA calculator that lets students track their academic performance as they go.",
     tags: ["JavaScript", "HTML", "CSS"],
