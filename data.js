@@ -47,7 +47,7 @@ const EXPERIENCE = [
   {
     role: "IT Support Intern",
     org: "University of Ibadan",
-    when: "Jan to Apr 2025",
+    when: "Jan to Apr 2026",
     note: "Ibadan, Nigeria. Internship.",
     points: [
       "Handled IT support and troubleshooting for the university's staff and students.",
@@ -58,7 +58,7 @@ const EXPERIENCE = [
   {
     role: "Junior Web Developer and Software Intern",
     org: "International Institute of Tropical Agriculture (IITA)",
-    when: "Jan to Jun 2024",
+    when: "Jan to Jun 2025",
     note: "Ibadan, Nigeria. Internship.",
     points: [
       "Wrote Python scripts to automate workflows and scraped data from IITA-related sites.",
@@ -156,7 +156,7 @@ const PROJECTS = [
     summary: "A personal dashboard that turns daily check-ins into visible progress across fitness, money and career, rewards consistency, and uses an AI advisor and forecasts to keep you on track.",
     tags: ["Supabase", "CI/CD", "TypeScript"],
     github: "https://github.com/gaiuso33/life-dashboard",
-    demo: "https://life-dashboard-neon-ten.vercel.app/"
+    demo: "https://life-dashboard-neon-ten.vercel.app/demo"
   },
   {
     title: "AI-Powered Resume Screener",
@@ -170,7 +170,7 @@ const PROJECTS = [
     title: "Automated Google Forms Generator",
     category: "ML and AI",
     summary: "Turns written exams, quizzes and study guides into auto-graded Google Forms, saving hours of manual data entry.",
-    tags: ["Python", "Scikit-Learn", "Pandas", "NLP"],
+    tags: ["React", "Python", "FastAPI", "Gemini API"],
     github: "",   // the repo is private; paste https://github.com/gaiuso33/form-generator-ui once it is public,
     demo: "https://form-generator-ui.vercel.app"
   },

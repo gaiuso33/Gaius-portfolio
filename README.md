@@ -52,9 +52,10 @@ I build web apps and machine learning tools that people actually use. I'm a stat
 
 | Project | What it does | Built with | Links |
 | --- | --- | --- | --- |
-| **Life Dashboard** | A personal dashboard that turns daily check-ins into visible progress across fitness, money and career | Supabase, CSS, TypeScript | [Code](https://github.com/gaiuso33/life-dashboard) · [Live demo](https://life-dashboard-neon-ten.vercel.app/) |
+| **Fraud Detection Service** | An API that scores payments for fraud, trained on simulated data, with tests, CI and monitoring | Python, XGBoost, FastAPI, Docker, Grafana | [Code](https://github.com/gaiuso33/fraud-detection) |
+| **Life Dashboard** | A personal dashboard that turns daily check-ins into visible progress across fitness, money and career | Supabase, CSS, TypeScript | [Code](https://github.com/gaiuso33/life-dashboard) · [Live demo](https://life-dashboard-neon-ten.vercel.app/demo) |
 | **Student Analytics** | A web dashboard for schools and departments to track student performance: grades, GPA trends, course difficulty and students at risk. | React, Python (Flask), Recharts | [Code](https://github.com/gaiuso33/student-analytics) · [Live demo](https://student-analytics-dash.netlify.app/) |
-| **Automated Google Forms Generator** | Turns written exams, quizzes and study guides into auto-graded Google Forms | Python, Scikit-Learn, Pandas, NLP | [Live demo](https://form-generator-ui.vercel.app) |
+| **Automated Google Forms Generator** | Turns written exams, quizzes and study guides into auto-graded Google Forms | React, Python, FastAPI, Gemini API | [Live demo](https://form-generator-ui.vercel.app) |
 | **AI-Powered Resume Screener** | Compares a resume PDF to a job description, then gives a match score, missing skills and tips | Python (Flask), PyPDF2, Chart.js, ReportLab | [Code](https://github.com/gaiuso33/resume-checker-main) · [Live demo](https://resume-checker-main-2.onrender.com) |
 | **GPA Calculator** | Helps students track their academic performance | JavaScript, HTML, CSS | [Code](https://github.com/gaiuso33/gpa-calculator-web/) · [Live demo](https://gaiuso33.github.io/gpa-calculator-web/) |
 | **E-Learning Web App** | Lets students browse courses, watch lessons and track progress | React, TailwindCSS, JavaScript | [Code](https://github.com/gaiuso33/e-learning-app) |
@@ -65,8 +66,8 @@ I build web apps and machine learning tools that people actually use. I'm a stat
 
 - **Software Engineering Intern, Crop2Cash** (Aug 2026 to now): Next.js and Supabase apps; API work that cut data retrieval times by 15%
 - **Machine Learning Engineer and Data Analyst, The Analyst Team** (Jan 2024 to now): fruit classifier, resume screener, XGBoost and Random Forest pipelines, MRI computer vision
-- **IT Support Intern, University of Ibadan** (Jan to Apr 2025): troubleshooting, networking, servers, routers and switches
-- **Junior Web Developer and Software Intern, IITA** (Jan to Jun 2024): Python automation, data scraping, first React projects
+- **IT Support Intern, University of Ibadan** (Jan to Apr 2026): troubleshooting, networking, servers, routers and switches
+- **Junior Web Developer and Software Intern, IITA** (Jan to Jun 2025): Python automation, data scraping, first React projects
 
 ---
 
