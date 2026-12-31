@@ -195,14 +195,6 @@ const PROJECTS = [
     tags: ["JavaScript", "HTML", "CSS"],
     github: "https://github.com/gaiuso33/gpa-calculator-web/",
     demo: "https://gaiuso33.github.io/gpa-calculator-web/"
-  },
-  {
-    title: "E-Learning Web App",
-    category: "Web",
-    summary: "A learning platform where students browse courses, watch lessons and track their progress.",
-    tags: ["React", "CSS", "JavaScript"],
-    github: "https://github.com/gaiuso33/e-learning-app",
-    demo: ""   // the old Vercel link is down; paste the new one after redeploying
   }
   /* ,{ title: "", category: "Web", summary: "", tags: [], github: "", demo: "" } */
 ];
