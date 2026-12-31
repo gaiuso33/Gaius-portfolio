@@ -1,6 +1,6 @@
 # Hi, I'm Gaius 👋
 
-**Software engineer and frontend developer with machine learning experience**
+**Full-stack developer who builds machine learning tools**
 
 I build web apps and machine learning tools that people actually use. I'm a statistics graduate finishing a computer science degree at the University of Ibadan, based in Ibadan, Nigeria, and available for freelance and full-time work.
 
